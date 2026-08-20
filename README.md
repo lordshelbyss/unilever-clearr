@@ -2,9 +2,16 @@
 
 Unilever Project NEXT — Compliance, Legal & Real-time Risk Engine for Legal Powerhouse Bangalore.
 
-## Live app
+**Host:** [Streamlit Community Cloud](https://streamlit.io/cloud) (native Streamlit, free public URL, auto-redeploy on `git push`).
 
-Deployed on [Streamlit Community Cloud](https://share.streamlit.io).
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=lordshelbyss/unilever-clearr&branch=main&mainModule=app.py)
+
+- Code: https://github.com/lordshelbyss/unilever-clearr
+- One-click deploy: https://share.streamlit.io/deploy?repository=lordshelbyss/unilever-clearr&branch=main&mainModule=app.py
+
+After the first deploy, the live app is typically:
+
+`https://unilever-clearr.streamlit.app`
 
 ## Local
 
